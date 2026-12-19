@@ -1,0 +1,18 @@
+{
+  "pc": "PC-11296",
+  "short": "d10-nonsharp-lp",
+  "title_line": "Improved modular-form dual bound delta_LP(10) > 0.056621167256610 (L_10 > 0.144393264633687) via M_5(Gamma_0(48), chi_{-3})",
+  "claim": "improvement of the published record",
+  "open_part": "Dual lower bound on L_10 and independent modular-form proof of strict non-sharpness L_10 > Delta_10 (beating arXiv:2610.24944v1's 0.056433853144)",
+  "prior_issues": [],
+  "sources": [
+    "https://doi.org/10.1090/noti1474",
+    "https://arxiv.org/abs/1909.04772",
+    "https://arxiv.org/abs/2206.15373",
+    "https://arxiv.org/abs/2206.09876",
+    "https://arxiv.org/abs/2211.09044",
+    "https://arxiv.org/abs/2607.11319",
+    "https://arxiv.org/abs/2610.24944",
+    "https://cohn.mit.edu/sphere-packing/"
+  ]
+}

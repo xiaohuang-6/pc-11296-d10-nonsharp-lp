@@ -1,0 +1,13 @@
+[1/7] Cohen-Oesterle dimensions OK (dim M_5(48)=38, E=12, S=26; dim S_5(3)=0; Sturm bound=40)
+[2/7] All 38 basis elements valid, rank=38 (max piv=40), w_48 check err <= 2.37e-47
+[3/7] Exact a_0=1, a_1..a_6=0, b_0=1.720844744710186 (40/40 digits)
+      delta_LP(10) > 0.056621167256610, Delta_LP(10) > 0.144393264633687 > 0.143411
+      vs CDLS 2022: density margin > 0.000982264633, ratio > 1.0068492977, cd margin > 0.000385177038
+      vs arXiv:2610.24944 (0.056433853144): cd gain > 0.000187314112, ratio > 1.0033191799
+[4/7] Exact E_5+S_5 split OK; exact Eisenstein floors: c_E(g) >= 4.1598240087e-05 at (3, 0, -1, 1), c_E(g~) >= 3.7148614545e-04 at (1, 0, 1, 1)
+[5/7] Exact newform-lift reconstruction (dev=0 to n=60, Sturm=40) & Arb C_w OK:
+      C_w(g)  <= 44.733159485342, n_0(g)  = 16661
+      C_w(g~) <= 46.875107311115, n_0(g~) = 3993
+[6/7] Exact integer scan 1 <= n <= 5400: all a_n >= 0 (n >= 7), all b_n >= 0, uniform c_E verified!
+[7/7] Exact tail dominance verified on 5401 <= n <= 16661 (and for all n > 16661 by c_E^2*n^3 > 4*C_w^2)!
+{"status": "VERIFIED", "pc": "PC-11296", "dimension": 10, "space": "M_5(Gamma_0(48), chi_{-3})", "dim_M": 38, "dim_E": 12, "dim_S": 26, "sturm_bound": 40, "T": 7, "b0_approx": "1.720844744710186", "b0_digits": "40/40", "center_density_lower": "0.056621167256610", "density_lower": "0.144393264633687", "cdls_2022_density_upper": "143411/1000000", "density_margin_lower": "0.000982264633", "density_ratio_lower": "1.0068492977", "center_density_margin_vs_cdls_lower": "0.000385177038", "epi_2026_center_density_lower": "0.056433853144", "center_density_gain_vs_epi_lower": "0.000187314112", "center_density_ratio_vs_epi_lower": "1.0033191799", "cE_g_lower": "4.1598240087e-05", "cE_gtilde_lower": "3.7148614545e-04", "Cw_g_upper": "44.733159485342", "Cw_gtilde_upper": "46.875107311115", "n0_g": 16661, "n0_gtilde": 3993, "direct_exact_scan_max_n": 5400}
